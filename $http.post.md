@@ -6,7 +6,7 @@
 다음은 POST 메소드로 서버에 데이터를 전송하여 데이터베이스에 저장하게 하는 코드입니다.
 
 ~~~javascript
-http({
+$http({
     method: "POST",
     url: "http://localhost:10000/todolist/",
     data: todo /* 미리 만들어진 todo라는 객체가 있다라고 가정하겠습니다. */
