@@ -7,3 +7,4 @@ AngularJS 학습을 정리하면서 스터디 모임에서 활용할 자료들�
 1. 프로 AngularJS, Apress, 애덤 프리먼 지음, 유윤선 옮김
 2. W3Schools
 3. Codeschool AngularJS free course
+4. Inflearn AngularJS를 활용한 TodoList 애플리케이션 만들기
