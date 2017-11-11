@@ -14,8 +14,8 @@ http 통신은 REST의 형식에 맞춰 http 메소드인 GET, POST, PUT, DELETE
 
 범용적으로 활용할 수 있는 AngularJS의 http 문법은 다음과 같습니다.
 
-1. [$http.get](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.get)
-2. [$http.get(single object)](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.get(single-object))
-3. [$http.post](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.post)
-4. [$http.delete](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.delete)
-5. [$http.put](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.put)
+[1. $http.get](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.get)
+[2. $http.get(single object)](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.get(single-object))
+[3. $http.post](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.post)
+[4. $http.delete](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.delete)
+[5. $http.put](https://github.com/GodfatherEmrys/-AngularJS-Study/wiki/$http.put)
