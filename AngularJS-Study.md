@@ -4,6 +4,7 @@ AngularJS 학습을 정리하면서 스터디 모임에서 활용할 자료들�
 
 학습에 참고한 자료들은 다음과 같습니다.
 
+
 1. 프로 AngularJS, Apress, 애덤 프리먼 지음, 유윤선 옮김
 1. W3Schools
 1. Codeschool AngularJS free course
